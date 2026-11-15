@@ -1,3 +1,5 @@
+# TODO: review
+
 def main():
 	b, r = [int(i) for i in input().split()]
 
